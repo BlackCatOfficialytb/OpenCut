@@ -7,7 +7,7 @@ const nextConfig: NextConfig = {
   },
   reactStrictMode: true,
   productionBrowserSourceMaps: true,
-  output: "standalone",
+  output: "export",
   images: {
     remotePatterns: [
       {
@@ -43,6 +43,7 @@ const nextConfig: NextConfig = {
         hostname: "api.unisvg.com",
       },
     ],
+    unoptimized: true,
   },
 };
 
