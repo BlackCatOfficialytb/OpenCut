@@ -2,6 +2,7 @@ import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router'
 import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools'
 import { TanStackDevtools } from '@tanstack/react-devtools'
 import { TooltipProvider } from '../components/ui/tooltip'
+import type { ReactNode } from 'react'
 
 import appCss from '../styles.css?url'
 
@@ -16,7 +17,7 @@ export const Route = createRootRoute({
         content: 'width=device-width, initial-scale=1',
       },
       {
-        title: 'OpenCut rewrite — beta.opencut.app',
+        title: 'OpenCut — new.opencut.app',
       },
     ],
     links: [
@@ -24,6 +25,10 @@ export const Route = createRootRoute({
         rel: 'icon',
         href: '/favicon.ico',
         type: 'image/x-icon',
+      },
+      {
+        rel: 'manifest',
+        href: '/manifest.json',
       },
       {
         rel: 'preconnect',
@@ -47,7 +52,7 @@ export const Route = createRootRoute({
   shellComponent: RootDocument,
 })
 
-function RootDocument({ children }: { children: React.ReactNode }) {
+function RootDocument({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
       <head>
